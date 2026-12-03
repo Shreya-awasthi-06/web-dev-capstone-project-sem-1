@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wanderlust Travel Agency — Discover breathtaking destinations, curated tour packages, sample itineraries, traveler reviews, and custom trip planning.">
+  <title>Wanderlust — Explore the World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Site Header & Primary Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Wanderlust Home">
+        <svg class="brand-icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+        </svg>
+        <span class="brand-name">Wanderlust</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero Banner -->
+    <section id="top" class="hero" aria-label="Welcome to Wanderlust">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="hero-title animate-fade-up">Explore the World with Wanderlust</h1>
+        <p class="hero-subtitle animate-fade-up delay-1">
+          Your adventure starts here. Discover breathtaking destinations, curated tours, and unforgettable experiences.
+        </p>
+        <div class="hero-actions animate-fade-up delay-2">
+          <a href="#packages" class="btn btn-accent">Start Your Journey</a>
+          <a href="#destinations" class="btn btn-outline-light">Explore Destinations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Destinations Grid -->
+    <section id="destinations" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Popular Destinations</h2>
+          <p class="section-subtitle">Handpicked corners of the globe ready for your next getaway.</p>
+        </div>
+
+        <div class="destinations-grid">
+          <article class="destination-card">
+            <figure class="card-media">
+              <img src="images/maldives.svg" alt="Maldives overwater bungalows above a crystal clear turquoise lagoon and white sandy beach" loading="lazy">
+              <span class="card-badge">Island Escape</span>
+            </figure>
+            <div class="card-body">
+              <h3>Maldives</h3>
+              <p>Crystal clear waters and white sandy beaches.</p>
+              <a href="#packages" class="text-link">View Tours &rarr;</a>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <figure class="card-media">
+              <img src="images/paris.svg" alt="Paris skyline at sunset featuring the Eiffel Tower reflected in the Seine River" loading="lazy">
+              <span class="card-badge">Culture &amp; Art</span>
+            </figure>
+            <div class="card-body">
+              <h3>Paris</h3>
+              <p>The city of lights and romance awaits you.</p>
+              <a href="#packages" class="text-link">View Tours &rarr;</a>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <figure class="card-media">
+              <img src="images/bali.svg" alt="Bali lakeside temple framed by emerald hills and green terraced rice fields" loading="lazy">
+              <span class="card-badge">Tropical Nature</span>
+            </figure>
+            <div class="card-body">
+              <h3>Bali</h3>
+              <p>Experience the magic of tropical paradise.</p>
+              <a href="#packages" class="text-link">View Tours &rarr;</a>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <figure class="card-media">
+              <img src="images/new-york.svg" alt="New York City skyline and the Statue of Liberty across the harbor at dusk" loading="lazy">
+              <span class="card-badge">City Break</span>
+            </figure>
+            <div class="card-body">
+              <h3>New York</h3>
+              <p>The city that never sleeps, full of wonders.</p>
+              <a href="#packages" class="text-link">View Tours &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tour Packages with Pure CSS Category Filter -->
+    <section id="packages" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Tour Packages</h2>
+          <p class="section-subtitle">Transparent pricing with hotels, guided tours, and local transfers included.</p>
+        </div>
+
+        <!-- Pure HTML/CSS Interactive Filter Controls (Zero JavaScript) -->
+        <div class="package-filter-wrapper">
+          <input type="radio" name="pkg-filter" id="filter-all" class="filter-radio" checked>
+          <input type="radio" name="pkg-filter" id="filter-beach" class="filter-radio">
+          <input type="radio" name="pkg-filter" id="filter-city" class="filter-radio">
+          <input type="radio" name="pkg-filter" id="filter-adventure" class="filter-radio">
+
+          <div class="filter-bar" role="group" aria-label="Filter tour packages by style">
+            <label for="filter-all" class="filter-pill">All Packages</label>
+            <label for="filter-beach" class="filter-pill">Beach</label>
+            <label for="filter-city" class="filter-pill">City</label>
+            <label for="filter-adventure" class="filter-pill">Adventure</label>
+          </div>
+
+          <div class="packages-grid">
+            <article class="package-card" data-category="beach">
+              <div class="package-tag">Most Popular</div>
+              <h3>Maldives Escape</h3>
+              <p class="package-desc">Luxury resort, snorkeling, island hopping</p>
+              <ul class="package-features">
+                <li>5-Star Overwater Villa Stay</li>
+                <li>Guided Coral Reef Snorkeling</li>
+                <li>Speedboat Airport Transfers</li>
+              </ul>
+              <div class="package-meta">
+                <span class="package-price">$1,499</span>
+                <span class="package-duration">6 Days / 5 Nights</span>
+              </div>
+              <a href="#contact" class="btn btn-primary btn-block">Book This Package</a>
+            </article>
+
+            <article class="package-card" data-category="city">
+              <div class="package-tag">Best Seller</div>
+              <h3>Paris Discovery</h3>
+              <p class="package-desc">Eiffel Tower, Louvre, Seine cruise</p>
+              <ul class="package-features">
+                <li>Boutique Hotel in Central Paris</li>
+                <li>Skip-the-Line Louvre &amp; Eiffel Pass</li>
+                <li>Evening Dinner Cruise on the Seine</li>
+              </ul>
+              <div class="package-meta">
+                <span class="package-price">$1,199</span>
+                <span class="package-duration">5 Days / 4 Nights</span>
+              </div>
+              <a href="#contact" class="btn btn-primary btn-block">Book This Package</a>
+            </article>
+
+            <article class="package-card" data-category="adventure">
+              <div class="package-tag">Great Value</div>
+              <h3>Bali Adventure</h3>
+              <p class="package-desc">Temples, rice terraces, beaches</p>
+              <ul class="package-features">
+                <li>Ubud Jungle Resort &amp; Seminyak Stay</li>
+                <li>Mount Batur Sunrise Trek &amp; Spa</li>
+                <li>Private Chauffeur &amp; Temple Guide</li>
+              </ul>
+              <div class="package-meta">
+                <span class="package-price">$999</span>
+                <span class="package-duration">6 Days / 5 Nights</span>
+              </div>
+              <a href="#contact" class="btn btn-primary btn-block">Book This Package</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works & Featured Itinerary with Semantic Aside -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">How It Works</h2>
+          <p class="section-subtitle">From daydreaming to boarding pass in three effortless steps.</p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number">01</span>
+            <h3>Pick Your Destination</h3>
+            <p>Browse our curated packages or tell us your dream cities, travel style, and budget.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">02</span>
+            <h3>Customize Your Itinerary</h3>
+            <p>Tailor stays, excursions, and dining recommendations with our dedicated travel specialists.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">03</span>
+            <h3>Pack &amp; Enjoy 24/7 Support</h3>
+            <p>Receive a unified digital itinerary with instant local concierge support throughout your trip.</p>
+          </li>
+        </ol>
+
+        <!-- Itinerary + Travel Highlights Aside Layout -->
+        <div class="itinerary-layout">
+          <div class="itinerary-main">
+            <h3 class="subsection-title">Sample Itinerary: Bali Adventure (6 Days)</h3>
+            <p class="subsection-lead">Click any day below to preview what is included in a typical Wanderlust journey.</p>
+
+            <div class="accordion-list">
+              <details class="itinerary-item" open>
+                <summary><span>Day 1</span> Arrival in Denpasar &amp; Ubud Welcome Dinner</summary>
+                <p>Private airport pickup to your hillside resort in Ubud, followed by a sunset Balinese welcome dinner overlooking the valley.</p>
+              </details>
+              <details class="itinerary-item">
+                <summary><span>Day 2</span> Tegalalang Rice Terraces &amp; Sacred Water Temple</summary>
+                <p>Morning walk through emerald terraced fields, coffee tasting, and a guided cultural visit to Tirta Empul Temple.</p>
+              </details>
+              <details class="itinerary-item">
+                <summary><span>Day 3</span> Mount Batur Sunrise Trek &amp; Natural Hot Springs</summary>
+                <p>Guided early-morning volcanic summit hike with panoramic breakfast views, unwinding afterward in geothermal springs.</p>
+              </details>
+              <details class="itinerary-item">
+                <summary><span>Day 4</span> Nusa Penida Island Day Cruise</summary>
+                <p>Fast boat across turquoise waters to Kelingking Beach and Angel&rsquo;s Billabong with guided snorkeling stops.</p>
+              </details>
+              <details class="itinerary-item">
+                <summary><span>Day 5 &ndash; 6</span> Seminyak Coastal Leisure &amp; Departure</summary>
+                <p>Relax by the ocean, explore local artisan markets, enjoy a complimentary spa session, and transfer smoothly to the airport.</p>
+              </details>
+            </div>
+          </div>
+
+          <aside class="travel-aside" aria-label="Trip Highlights and Traveler Perks">
+            <h3>Every Package Includes</h3>
+            <ul class="perk-list">
+              <li>Handpicked 4- &amp; 5-star accommodations</li>
+              <li>Daily breakfast &amp; curated local dining</li>
+              <li>Airport transfers &amp; licensed local guides</li>
+              <li>Flexible rescheduling up to 14 days prior</li>
+              <li>24/7 on-trip WhatsApp &amp; phone concierge</li>
+            </ul>
+            <div class="aside-stats">
+              <div>
+                <strong>15,000+</strong>
+                <span>Happy Travelers</span>
+              </div>
+              <div>
+                <strong>4.9 / 5</strong>
+                <span>Average Rating</span>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-accent btn-block">Request Custom Itinerary</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Traveler Testimonials -->
+    <section id="testimonials" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">What Our Travelers Say</h2>
+          <p class="section-subtitle">Real stories from explorers who traveled the globe with Wanderlust.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              &ldquo;Our Maldives Escape was seamless from the moment we landed. Every speedboat transfer and snorkeling excursion ran right on schedule.&rdquo;
+            </blockquote>
+            <div class="reviewer">
+              <img src="images/avatar-1.svg" alt="Portrait illustration of Aarav Mehta" width="48" height="48" loading="lazy">
+              <div>
+                <h4>Aarav Mehta</h4>
+                <span>Maldives Escape</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              &ldquo;Skip-the-line museum passes and the Seine dinner cruise made Paris feel effortless. Best value tour package we have ever booked.&rdquo;
+            </blockquote>
+            <div class="reviewer">
+              <img src="images/avatar-2.svg" alt="Portrait illustration of Elena Carter" width="48" height="48" loading="lazy">
+              <div>
+                <h4>Elena Carter</h4>
+                <span>Paris Discovery</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              &ldquo;Watching the sunrise from Mount Batur and staying in Ubud was unforgettable. Our local guide felt like an old friend.&rdquo;
+            </blockquote>
+            <div class="reviewer">
+              <img src="images/avatar-3.svg" alt="Portrait illustration of Kabir Sharma" width="48" height="48" loading="lazy">
+              <div>
+                <h4>Kabir Sharma</h4>
+                <span>Bali Adventure</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Travel Blog -->
+    <section id="blog" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Travel Journal &amp; Tips</h2>
+          <p class="section-subtitle">Practical guides to help you pack smarter and explore deeper.</p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <figure class="card-media">
+              <img src="images/blog-packing.svg" alt="Illustration of a blue suitcase, passport, and camera for carry-on packing" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <span class="blog-meta">Packing Guide &bull; 4 min read</span>
+              <h3>How to Pack a Single Carry-On for a 7-Day Trip</h3>
+              <p>Master capsule wardrobes, rolling techniques, and travel-size essentials so you never wait at baggage claim again.</p>
+              <a href="#contact" class="text-link">Ask Our Planners &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <figure class="card-media">
+              <img src="images/blog-budget.svg" alt="Illustration of a folded world map with a dotted travel route and compass" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <span class="blog-meta">Smart Planning &bull; 5 min read</span>
+              <h3>Best Shoulder-Season Months for Europe &amp; Asia</h3>
+              <p>Save up to 35% on flights and enjoy quieter landmarks by timing your holiday just outside peak crowds.</p>
+              <a href="#contact" class="text-link">Ask Our Planners &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <figure class="card-media">
+              <img src="images/blog-hidden-gems.svg" alt="Illustration of a glowing camping tent under stars in a mountain valley" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <span class="blog-meta">Inspiration &bull; 6 min read</span>
+              <h3>5 Underrated Mountain &amp; Coastal Escapes for 2026</h3>
+              <p>Step beyond the standard tourist trail with scenic valleys, quiet coastal towns, and authentic local stays.</p>
+              <a href="#contact" class="text-link">Ask Our Planners &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Trip Inquiry Form -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <h2 class="section-title text-left">Plan Your Next Trip</h2>
+            <p class="contact-lead">
+              Have questions about a package or want a tailor-made itinerary? Fill out the inquiry form and a Wanderlust specialist will get back to you within 24 hours.
+            </p>
+            <ul class="contact-details">
+              <li>
+                <strong>Email:</strong>
+                <a href="mailto:hello@wanderlust-travel.example">hello@wanderlust-travel.example</a>
+              </li>
+              <li>
+                <strong>Phone:</strong>
+                <a href="tel:+911245550192">+91 124 555 0192</a>
+              </li>
+              <li>
+                <strong>Office Hours:</strong>
+                <span>Mon &ndash; Sat, 9:00 AM &ndash; 7:00 PM IST</span>
+              </li>
+              <li>
+                <strong>Headquarters:</strong>
+                <span>Cyber Hub, Gurugram, Haryana, India</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="inquiry-form" action="#contact" method="get" aria-label="Trip Inquiry Form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="full-name" name="full-name" placeholder="e.g., Shreya Awasthi" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="destination">Preferred Destination <span aria-hidden="true">*</span></label>
+                <select id="destination" name="destination" required>
+                  <option value="" disabled selected>Select a destination</option>
+                  <option value="maldives">Maldives Escape ($1,499)</option>
+                  <option value="paris">Paris Discovery ($1,199)</option>
+                  <option value="bali">Bali Adventure ($999)</option>
+                  <option value="new-york">New York City Break</option>
+                  <option value="custom">Custom Multi-City Trip</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="travelers">Number of Travelers <span aria-hidden="true">*</span></label>
+                <input type="number" id="travelers" name="travelers" min="1" max="20" value="2" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="travel-date">Preferred Start Date</label>
+              <input type="date" id="travel-date" name="travel-date">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Trip Details &amp; Special Requests <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your ideal pace, hotel preferences, or activities..." required></textarea>
+            </div>
+
+            <div class="form-checkbox">
+              <input type="checkbox" id="newsletter" name="newsletter">
+              <label for="newsletter">Send me seasonal flight deals and travel guides.</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Send Trip Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand brand-light">
+          <svg class="brand-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+          <span class="brand-name">Wanderlust</span>
+        </a>
+        <p>Curated tours, transparent pricing, and unforgettable journeys across the world&rsquo;s most inspiring destinations.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#destinations">Popular Destinations</a></li>
+          <li><a href="#packages">Tour Packages</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#blog">Travel Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#testimonials">Traveler Reviews</a></li>
+          <li><a href="#contact">Custom Inquiry</a></li>
+          <li><a href="#how-it-works">Sample Itinerary</a></li>
+          <li><a href="#top">Back to Top</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#contact" aria-label="Follow Wanderlust on Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#contact" aria-label="Follow Wanderlust on X">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4l16 16M20 4L4 20"></path>
+            </svg>
+          </a>
+          <a href="#contact" aria-label="Follow Wanderlust on Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#contact" aria-label="Follow Wanderlust on YouTube">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Wanderlust Travel Agency. Built with Semantic HTML5 &amp; CSS3.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
